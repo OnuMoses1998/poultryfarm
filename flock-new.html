@@ -1,0 +1,10 @@
+<!doctype html><html lang="en" class="h-full"><head><meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>New Flock · PoultryBook</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="/css/app.css"/>
+</head><body class="flex h-full min-h-dvh items-center justify-center bg-page font-sans text-ink">
+<div class="relative h-full max-h-[840px] min-h-0 w-full max-w-[420px] overflow-hidden rounded-[20px] border border-edge bg-card max-[440px]:max-h-none max-[440px]:rounded-none max-[440px]:border-0">
+<main class="absolute inset-0 flex flex-col overflow-y-auto px-[22px] pb-[calc(24px+env(safe-area-inset-bottom,0px))] pt-[calc(22px+env(safe-area-inset-top,0px))]">
+<div class="flex items-center justify-between text-lg text-brand"><a href="/flocks">←</a><a href="/alerts">🔔</a></div><h1 id="ttl" class="mb-1 mt-2 text-center text-[22px] font-bold">New Flock</h1><p class="mb-4 text-center text-sm text-muted">Hatch date, breed and housing</p><form id="f" class="flex flex-1 flex-col "><label class="lbl">Bird Type</label><div id="types" class="flex flex-wrap gap-2"><button type="button" data-t="Layer" class="chip !mr-0 chip-sel">Layer</button><button type="button" data-t="Broiler" class="chip !mr-0">Broiler</button></div><label class="lbl">Hatch Date</label><input class="in" name="hatchDate" type="date" placeholder="" /><label class="lbl">Breed</label><input class="in" name="breed" type="text" placeholder="e.g. Isa Brown" /><label class="lbl">Quantity</label><input class="in" name="birds" type="number" placeholder="1200" min="1"/><label class="lbl">Housing</label><input class="in" name="housing" type="text" placeholder="e.g. Shed B - House 3" /><label class="lbl">Notes</label><input class="in" name="notes" type="text" placeholder="e.g. Vaccinated on arrival" /><div class="er"></div><div class="h-4"></div><button class="btn" type="submit">Create</button></form>
+</main></div><script type="module" src="/js/flock-new.js"></script></body></html>

@@ -1,0 +1,10 @@
+<!doctype html><html lang="en" class="h-full"><head><meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>Flock · PoultryBook</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="/css/app.css"/>
+</head><body class="flex h-full min-h-dvh items-center justify-center bg-page font-sans text-ink">
+<div class="relative h-full max-h-[840px] min-h-0 w-full max-w-[420px] overflow-hidden rounded-[20px] border border-edge bg-card max-[440px]:max-h-none max-[440px]:rounded-none max-[440px]:border-0">
+<main class="absolute inset-0 flex flex-col overflow-y-auto px-[22px] pb-[calc(24px+env(safe-area-inset-bottom,0px))] pt-[calc(22px+env(safe-area-inset-top,0px))]">
+<div class="flex items-center justify-between text-lg text-brand"><a href="/flocks">←</a><a href="/alerts">🔔</a></div><div class="mt-4 flex items-start gap-3"><div class="min-w-0 flex-1"><h1 id="name" class="text-xl font-bold">Flock</h1><div id="sub" class="mt-1 text-base text-muted">—</div><a id="edit" href="/flock-new" class="btn mt-3 !h-9 !w-24 !rounded-full">Edit</a></div><div class="flex h-24 w-24 flex-none items-center justify-center rounded-xl bg-mint text-5xl">🐔</div></div><div class="card2 mt-5 text-sm"><div class="flex justify-between py-1"><span class="text-muted">Breed</span><b id="breed">—</b></div><div class="flex justify-between py-1"><span class="text-muted">Housing</span><b id="pen">—</b></div><div class="flex justify-between py-1"><span class="text-muted">Hatch date</span><b id="hatch">—</b></div><div class="flex justify-between py-1"><span class="text-muted">Status</span><b id="status">—</b></div><div class="py-1 text-muted" id="notes"></div></div><h2 class="mb-2 font-bold">Vaccination Timeline</h2><div class="er" id="err"></div><div id="tl" class="grid grid-cols-2 gap-3"></div>
+</main></div><script type="module" src="/js/flock-detail.js"></script></body></html>
